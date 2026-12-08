@@ -64,4 +64,3 @@ Uppgifterna är nedskrivna ur minnet ungefär 30 år efteråt. Det som Kristofer
 * Uppgiften om att han slutade när det blev aktuellt att bli ordförande stämmer med att han var förbundsordförande från 2000 enligt Verksamhetsberättelse 2000.
 * Ekonomiproblemen efter ett platsbyte kan höra ihop med att [Scientium 5/2003](Scientium%202003-5.md) beskriver NORNA som "kämpigt på senare år". Men NORNA hölls på Kaggeholm både 2003 och 2004, så platsbytet bör ha skett före 2003 eller efter 2004. Det är inte utrett.
 * Kansliet låg på Observatoriekullen enligt [Verksamhetsberättelse 1997](../dokument/RS%201998/Verksamhetsberättelse%201997.md) och [Verksamhetsplan 1998](../dokument/RS%201998/Verksamhetsplan%201998.md).
-* Kristofer skrev namnet som "Göran Remme", men [Scientium 4/2003](Scientium%202003-4.md) skriver Rämme.
